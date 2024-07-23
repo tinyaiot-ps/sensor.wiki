@@ -68,12 +68,12 @@ The following tables describe how each component is wired to the Seeed Studio XI
 ## Box Design
 All electrical components are encased in a box that was 3D-printed using PLA filament. In order to minimize the risk of theft and vandalism, black filament was chosen to avoid drawing any attention to them.
 
+<img src="https://github.com/tinyaiot-ps/sensor/blob/main/wiki/box.jpg" width="50%"/>
+
 Starting at the bottom of the box, there is an indent and five holes for the time-of-flight sensor. Four smaller holes are reserved for plastic screws that firmly hold the sensor in its designated position. A single larger hole allows the sensor to see the outside.
 
 Two small inner walls and one of the shorter outer walls prevent the LoRa transceiver and the microcontroller from moving around too much. A small hole in one of the longer walls allows the antenna to stick out of the box. The remaining space in the is mostly occupied by cables.
 
 A divider sheet that is placed on a small seam separates the bottom compartment from the top compartment. The LiPo battery is placed on top of this sheet. A square hole allows the battery's cables to connect to the battery socket below. We estimate that a battery with a capacity of 4000 mAh can sustain the sensor for at least one year.
 
-The lid of the box can be glued to the top of a trash bin. A small rail prevents the box from falling into a bin and also allows the lid to slide off to the right. To prevent the lid from accidentally dropping the box, a cantilever has to be slightly pressed upwards before the lid can be removed. 
-
-<img src="https://github.com/tinyaiot-ps/sensor/blob/main/wiki/box.jpg" width="50%"/>
+The lid of the box can be glued to the top of a trash bin. A small rail prevents the box from falling into a bin and also allows the lid to slide off to the right. To prevent the lid from accidentally dropping the box, a cantilever has to be slightly pressed upwards before the lid can be removed.
