@@ -1,0 +1,1 @@
+This page provides information about the communication protocols and services that are used by our smart trash bins.
