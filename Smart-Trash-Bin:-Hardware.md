@@ -66,7 +66,7 @@ The following tables describe how each component is wired to the Seeed Studio XI
 | VDIV | GPIO4 | gray |
 
 ## Box Design
-All electrical components are encased in a box that was 3D-printed using PLA filament. In order to minimize the risk of theft and vandalism, black filament was chosen to avoid drawing any attention to them.
+All electrical components are encased in a box. The 3D model of this box was created in [Blender](https://www.blender.org/) and can be loaded from the file [`box.blend`](https://github.com/tinyaiot-ps/sensor/blob/main/trash_bin/box.blend). The model has been 3D-printed using black PLA filament to to avoid drawing any attention to them.
 
 <img src="https://github.com/tinyaiot-ps/sensor/blob/main/wiki/box.jpg" width="50%"/>
 
