@@ -1,1 +1,1 @@
-This page provides information about the communication protocols and services that are used by our smart trash bins.
+This page provides information regarding the communication protocols and services used for sensor data transfer and handling in our smart trash bins.
