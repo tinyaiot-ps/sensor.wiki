@@ -20,3 +20,5 @@ The sensor measurements received by The Things Network are sent to the backend d
 
 ## The Things Network Configuration
 Each sensor device is registered at The Things Network and then the messages sent by sensor devices are received and processed at TTN. Device registering can be carried out under “End Devices” menu as can be seen in the following image:
+
+<img src="https://github.com/tinyaiot-ps/sensor/blob/main/wiki/TTN Device Registering.jpg" width="100%"/>
