@@ -27,5 +27,9 @@ In The Things Network configuration, custom JSON (Java Script Object Notation) p
 
 In order to connect to MQTT an API key needs to be generated at The Things Network which functions as connection password. This is shown under Integrations -> MQTT menu on TTN as can be seen in the following image: 
 
+<img src="https://github.com/tinyaiot-ps/sensor/blob/main/wiki/API Key at TTN.jpg" width="100%"/>
+
+Once the sensor devices are registered successfully at TTN, then any live data sent by these sensor devices can also be seen on TTN under “Live Data” menu as can be seen in the following image:
+
 
 
