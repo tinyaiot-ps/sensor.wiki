@@ -22,3 +22,18 @@ The sensor measurements received by The Things Network are sent to the backend d
 Each sensor device is registered at The Things Network and then the messages sent by sensor devices are received and processed at TTN. Device registering can be carried out under “End Devices” menu as can be seen in the following image:
 
 <img src="https://github.com/tinyaiot-ps/sensor/blob/main/wiki/TTN Device Registering.jpg" width="100%"/>
+
+In The Things Network configuration, custom JSON (Java Script Object Notation) payload formatter is defined as below in order to decode the messages received at TTN sent by sensor device.
+
+function decodeUplink(input) {
+ var bytes = input.bytes;
+  var decoded = {};
+  // Assuming 0046 is the entire payload and it's a 16-bit integer
+  decoded.value = (bytes[0] << 8) | bytes[1];
+  return {
+    data: decoded
+  };
+}
+
+
+
