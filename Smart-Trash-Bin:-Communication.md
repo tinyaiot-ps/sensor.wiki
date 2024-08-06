@@ -3,3 +3,5 @@ This page provides information regarding the communication protocols and service
 ## Contents
 - [Communication Protocols](#communication-protocols)
 - [The Things Network Configuration](#the-things-network-configuration)
+
+## Communication Protocols
