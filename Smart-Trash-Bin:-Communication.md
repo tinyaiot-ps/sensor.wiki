@@ -10,7 +10,7 @@ The trash can is fitted with a Time of Flight (ToF) sensor which is the distance
 Our smart trash can that has the Time of Flight sensor deployed in it acts as the End Node or the End Device in the LoRaWAN network. Then, comes the LoRa gateway which is mounted for example, on a rooftop. The LoRa gateway receives messages sent from sensor device installed in smart trash cans and in turn forwards these LoRa messages containing sensor measurements to the Network Server in LoRaWAN network which is 
 [The Things Network](https://www.thethingsnetwork.org/) (TTN) in our case as can be seen in the following image. 
 
-<img src="https://github.com/tinyaiot-ps/sensor/blob/main/wiki/Communication.jpg" width="100%"/>
+<img src="https://github.com/tinyaiot-ps/sensor/blob/main/wiki/Workflow.jpg" width="100%"/>
 
 The Things Network Server is a critical component for any LoRaWAN solution. The Things Network aggregates and processes the sensor data received from the LoRa gateways. It ensures that the data meets LoRaWAN specifications and further routes it to the Application Server on the other end of the network. LoRa is one of the most promising technologies for loT applications together with it’s LoRaWAN communication protocol. LoRa together with LoRaWAN offer a number of favourable features that are well suited for "TinyAIoT" Project scenario. It offers long range communication capabilities along with low power consumption. It can scale to support thousands of devices and it is also cost effective. 
 
