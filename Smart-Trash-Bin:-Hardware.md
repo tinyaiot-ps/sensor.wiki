@@ -26,12 +26,12 @@ The Seeed Studio XIAO ESP32S3 is a very small yet powerful microcontroller board
 
 The lithium polymer battery powers the entire device. Its capacity does not matter for testing, but for deployment we recommend at least 4000 mAh. Before attaching a battery to the sensor, check whether the poles of the battery match the poles on the socket.
 
-The senseBox VL53L8CX time-of-flight sensor measures either an 8x8 or a 4x4 grid of distances by emitting infrared light pulses in a 45° cone. We only use the 4x4 grid for our trash bin sensors. Since the pulses are sent out in a cone, the area covered by the pulses gets smaller the more trash is contained in a bin. This means that we do not get much information about the height profile in the tash bin at close ranges. Additionally, we save some energy by using the smaller grid.
+The senseBox VL53L8CX time-of-flight sensor measures either an 8x8 or a 4x4 grid of distances by emitting infrared light pulses in a 45° cone. We only use the 4x4 grid for our trash bin sensors. Since the pulses are sent out in a cone, the area covered by the pulses gets smaller the more trash is contained in a bin. This means that we do not get much information about the height profile in the trash bin at close ranges. Additionally, we save some energy by using the smaller grid.
 
-The Adafruit RFM95W radio transceiver provides the ability to send and receive radio signals such as LoRaWAN packets. The 868 MHz antenna enhances the board's ability to detect these signals. An identifer of four or eight bytes is delivered alongside each transceiver. This identifier should be copied onto the board as soon as possible because it is needed to register these devices on platforms like [The Things Network](https://www.thethingsnetwork.org/). When testing LoRa-related code, it is important to know exactly where the closest gateway is in order to rule out signal issues. Although LoRa can cover very large distances, its signal quality heavily depends on a clear line of sight to a gateway.
+The Adafruit RFM95W radio transceiver provides the ability to send and receive radio signals such as LoRaWAN packets. The 868 MHz antenna enhances the board's ability to detect these signals. An identifier of four or eight bytes is delivered alongside each transceiver. This identifier should be copied onto the board as soon as possible because it is needed to register these devices on platforms like [The Things Network](https://www.thethingsnetwork.org/). When testing LoRa-related code, it is important to know exactly where the closest gateway is in order to rule out signal issues. Although LoRa can cover very large distances, its signal quality heavily depends on a clear line of sight to a gateway.
 
 ## Wiring
-The electrical diagram on the left uses labelled lines to represent connections between components. The image on the right shows how the wiring shown in the diagram looks in the real world, including the colors used to identify each wire's role. The components' positions relative to each other are the same in both images except for the voltage divider.
+The electrical diagram on the left uses labeled lines to represent connections between components. The image on the right shows how the wiring shown in the diagram looks in the real world, including the colors used to identify each wire's role. The components' positions relative to each other are the same in both images except for the voltage divider.
 
 <img src="https://github.com/tinyaiot-ps/sensor/blob/main/wiki/schematic.svg" width="49%"/> <img src="https://github.com/tinyaiot-ps/sensor/blob/main/wiki/wiring.jpg" width="46%"/>
 
@@ -66,13 +66,13 @@ The following tables describe how each component is wired to the Seeed Studio XI
 | VDIV | GPIO4 | gray |
 
 ## Box Design
-All electrical components are encased in a box. The 3D model of this box was created in [Blender](https://www.blender.org/) and can be loaded from the file [`box.blend`](https://github.com/tinyaiot-ps/sensor/blob/main/trash_bin/box.blend). The model has been 3D-printed using black PLA filament to to avoid drawing any attention to them.
+All electrical components are encased in a box. The 3D model of this box was created in [Blender](https://www.blender.org/) and can be loaded from the file [`box.blend`](https://github.com/tinyaiot-ps/sensor/blob/main/trash_bin/box.blend). The model has been 3D-printed using black PLA filament to avoid drawing any attention to them.
 
 <img src="https://github.com/tinyaiot-ps/sensor/blob/main/wiki/box.jpg" width="50%"/>
 
 Starting at the bottom of the box, there is an indent and five holes for the time-of-flight sensor. Four smaller holes are reserved for plastic screws that firmly hold the sensor in its designated position. A single larger hole allows the sensor to see the outside.
 
-Two small inner walls and one of the shorter outer walls prevent the LoRa transceiver and the microcontroller from moving around too much. A small hole in one of the longer walls allows the antenna to stick out of the box. The remaining space in the is mostly occupied by cables.
+Two small inner walls and one of the shorter outer walls prevent the LoRa transceiver and the microcontroller from moving around too much. A small hole in one of the longer walls allows the antenna to stick out of the box. The remaining space in the box is mostly occupied by cables.
 
 A divider sheet that is placed on a small seam separates the bottom compartment from the top compartment. The LiPo battery is placed on top of this sheet. A square hole allows the battery's cables to connect to the battery socket below. We estimate that a battery with a capacity of 4000 mAh can sustain the sensor for at least one year.
 
