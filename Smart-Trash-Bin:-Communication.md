@@ -7,7 +7,7 @@ This page provides information regarding the communication protocols and service
 ## Communication Protocols
 The trash can is fitted with a Time of Flight (ToF) sensor which is the distance sensor, thus, making it a smart trash can. 
 
-<img src="https://github.com/tinyaiot-ps/sensor/blob/main/wiki/SmartBin.jpg" width="50%"/>
+<img src="https://github.com/tinyaiot-ps/sensor/blob/main/wiki/SmartBin.jpg" width="60%"/>
 
 The Time of Flight sensor records the fill level of the trash can and sends these measurements using LoRa Gateway which is part of the LoRaWAN network. LoRaWAN stands for Long Range Wide Area Network and it is the name of the protocol that actually defines the system architecture and the communication parameters where as LoRa (Long Range) allows for long range communication. The LoRaWAN protocol implements communication details like data security, operations and quality of service etc. Moreover, it  also functions as a standard for carrying out communication with gateways in the network, thus, also enabling interoperability. 
 
