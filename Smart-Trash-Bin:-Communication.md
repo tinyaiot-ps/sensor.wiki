@@ -21,7 +21,7 @@ The sensor measurements received by The Things Network are sent to the backend d
 Hence, our backend database acts as MQTT Topic Subscriber and subscribes to relevant MQTT Topic in order to receive sensor recorded measurements from TTN where these messages are stored. Our smart trash can acts as MQTT Publisher in "TinyAIoT" project scenario. 
 
 ## The Things Network Configuration
-Each sensor device is registered at The Things Network and then the messages sent by sensor devices are received and processed at TTN. Device registering can be carried out under “End Devices” menu as can be seen in the following image:
+Each sensor device is registered at The Things Network and then the messages sent by sensor devices are received and processed at TTN. Device registering can be carried out under “End Devices” menu as can be seen in the following image which was used for registering TinyAIoT sensor devices:
 
 <img src="https://github.com/tinyaiot-ps/sensor/blob/main/wiki/TTN Device Registering.jpg" width="100%"/>
 
@@ -29,13 +29,13 @@ Each sensor device is registered at The Things Network and then the messages sen
 
 In The Things Network configuration, custom JSON (Java Script Object Notation) payload formatter is defined in order to decode the messages received at TTN sent by sensor device.
 
-In order to connect to MQTT an API key needs to be generated at The Things Network which functions as connection password. This is shown under "Integrations -> MQTT" menu on TTN as can be seen in the following image: 
+In order to connect to MQTT an API key needs to be generated at The Things Network which functions as connection password. This is shown under "Integrations -> MQTT" menu on TTN as can be seen in the following image which was used for setting up the integrations for TinyAIoT project: 
 
 
 <img src="https://github.com/tinyaiot-ps/sensor/blob/main/wiki/API Key at TTN.jpg" width="100%"/>
 
 
-Once the sensor devices are registered successfully at TTN, then any live data sent by these sensor devices can also be seen on TTN under “Live Data” menu as can be seen in the following image:
+Once the sensor devices are registered successfully at TTN, then any live data sent by these sensor devices can also be seen on TTN under “Live Data” menu as illustrated in the following image which was used for our TinyAIoT project scenario:
 
 <img src="https://github.com/tinyaiot-ps/sensor/blob/main/wiki/TTN Live Data.jpg" width="100%"/>
 
