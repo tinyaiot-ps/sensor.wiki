@@ -1,4 +1,4 @@
-This page provides information regarding the communication protocols and services used for sensor data transfer and handling in our smart trash cans.
+This page provides information regarding the communication protocols and services used for sensor data transfer and handling in our smart trash cans for TinyAIoT project.
 
 ## Contents
 - [Communication Protocols](#communication-protocols)
