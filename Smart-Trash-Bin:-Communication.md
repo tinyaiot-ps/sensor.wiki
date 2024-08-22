@@ -5,7 +5,11 @@ This page provides information regarding the communication protocols and service
 - [The Things Network Configuration](#the-things-network-configuration)
 
 ## Communication Protocols
-The trash can is fitted with a Time of Flight (ToF) sensor which is the distance sensor, thus, making it a smart trash can. The Time of Flight sensor records the fill level of the trash can and sends these measurements using LoRa Gateway which is part of the LoRaWAN network. LoRaWAN stands for Long Range Wide Area Network and it is the name of the protocol that actually defines the system architecture and the communication parameters where as LoRa (Long Range) allows for long range communication. The LoRaWAN protocol implements communication details like data security, operations and quality of service etc. Moreover, it  also functions as a standard for carrying out communication with gateways in the network, thus, also enabling interoperability. 
+The trash can is fitted with a Time of Flight (ToF) sensor which is the distance sensor, thus, making it a smart trash can. 
+
+<img src="https://github.com/tinyaiot-ps/sensor/blob/main/wiki/SmartBin.jpg" width="100%"/>
+
+The Time of Flight sensor records the fill level of the trash can and sends these measurements using LoRa Gateway which is part of the LoRaWAN network. LoRaWAN stands for Long Range Wide Area Network and it is the name of the protocol that actually defines the system architecture and the communication parameters where as LoRa (Long Range) allows for long range communication. The LoRaWAN protocol implements communication details like data security, operations and quality of service etc. Moreover, it  also functions as a standard for carrying out communication with gateways in the network, thus, also enabling interoperability. 
 
  A LoRaWAN network consists of a star topology which includes three different types of devices: end devices, gateways and network server. The end devices are the various applications that send the collected data to the gateways using LoRa technology and the gateways forward the data packets received from the end devices to a network server. 
 Our smart trash can that has the Time of Flight sensor deployed in it acts as the End Node or the End Device in the LoRaWAN network. Then, comes the LoRa gateway which is mounted on a rooftop. This LoRa gateway receives messages sent from sensor devices installed in our smart trash cans and in turn forwards these messages containing sensor measurements to the Network Server in LoRaWAN network which is 
