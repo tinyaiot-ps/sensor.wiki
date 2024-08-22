@@ -110,7 +110,7 @@ The battery API is used to measure the battery's voltage. The C++ namespace `Bat
 | `measure()` | Performs a single voltage measurement. Multiple measurements are required for stable values. |
 | `end()` | Does nothing. It was just added for the sake of API consistency. |
 
-Initially, the GPIO pin of the voltage divider is configured for analog readings with appropriate bit resolution and attenuation. When a voltage is measured, it is added to a grand total while a counter keeps track of the number of completed measurements. When 15 measurements were made, the total is divided by the counter to receive the final measurement as the average of all measurments. The number 15 was mostly an arbitrary choice. Any number that assures the final measurement's stability will suffice here. No more measurements will be taken once a final result has been computed.
+Initially, the GPIO pin of the voltage divider is configured for analog readings with appropriate bit resolution and attenuation. When a voltage is measured, it is added to a grand total while a counter keeps track of the number of completed measurements. When 15 measurements were made, the total is divided by the counter to receive the final measurement as the average of all measurements. The number 15 was mostly an arbitrary choice. Any number that assures the final measurement's stability will suffice here. No more measurements will be taken once a final result has been computed.
 
 The battery API's state transitions can be described using the following diagram.
 
@@ -165,7 +165,7 @@ failed -- end() --> finish
 ```
 
 ### The LoRa Transceiver API
-The LoRa transceiver API is used to send the measured voltage and distance to our backend using LoRaWAN. It relies on the battery and ToF sensor API to provide measurements and packs them into a message. The C++ namespace `LoraTransceiver` contains the API's variables and functions.
+The LoRa transceiver API is used to send the measured voltage and distance to our backend using LoRaWAN. It relies on the battery and ToF sensor API to provide measurements and pack them into a message. The C++ namespace `LoraTransceiver` contains the API's variables and functions.
 
 | Name | Description |
 |-|-|
