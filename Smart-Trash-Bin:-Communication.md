@@ -7,7 +7,7 @@ This page provides information regarding the communication protocols and service
 ## Communication Protocols
 The trash can is fitted with a Time of Flight (ToF) sensor which is the distance sensor, thus, making it a smart trash can. The Time of Flight sensor records the fill level of the trash can and sends these measurements using LoRa Gateway which is part of the LoRaWAN network.
 
-<img src="https://github.com/tinyaiot-ps/sensor/blob/main/wiki/SmartBin.jpg" width="50%"/>
+<img src="https://github.com/tinyaiot-ps/sensor/blob/main/wiki/SmartBin.jpg" width="40%"/>
 
 
 
