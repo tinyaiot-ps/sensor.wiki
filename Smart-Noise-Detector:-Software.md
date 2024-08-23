@@ -3,7 +3,7 @@ This page provides information about the software of our smart noise detector.
 ## Contents
 - [Tools & Libraries](#tools--libraries)
 - [Settings](#settings)
-- [The Measurement Cycle](#the-measurement-cycle)
+- [Inference Cycle](#inference-cycle)
 - [Tiny Machine Learning](#tiny-machine-learning)
 
 ## Tools & Libraries
@@ -30,7 +30,7 @@ The top of the file contains configurations that need to be changed based on the
 | `sensorId` | A unique identifier assigned to the specific device, allowing the backend to distinguish between data from multiple devices. |
 
 
-## The Inference Cycle
+## Inference Cycle
 The software continuously classifies ambient noise using a pre-trained machine learning model and sends the results to a backend server over Wi-Fi. The system operates in a loop that handles data acquisition, inference, and network communication.
 
 The process is divided into phases, which are executed sequentially. The main phases in the code are initialization, data collection, inference, and result transmission. The process repeats once all phases are complete, and no power-saving modes or deep sleep are implemented.
