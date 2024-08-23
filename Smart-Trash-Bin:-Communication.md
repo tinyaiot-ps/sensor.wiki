@@ -56,10 +56,10 @@ function decodeUplink(input) {
 <br>
 
 In order to connect to MQTT an API key needs to be generated at The Things Network which functions as connection password. This is shown under "Integrations -> MQTT" menu on TTN as can be seen in the following image which was used for setting up the integrations for "TinyAIoT" project: 
-
+<br><br>
 
 <img src="https://github.com/tinyaiot-ps/sensor/blob/main/wiki/API Key at TTN.jpg" width="100%"/>
-
+<br><br>
 
 Once the sensor devices are registered successfully at TTN, then any live data sent by these sensor devices can also be seen on TTN under “Live Data” menu as illustrated in the following image which was used for our "TinyAIoT" project scenario:
 <br><br>
