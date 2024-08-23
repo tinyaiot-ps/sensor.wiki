@@ -35,10 +35,10 @@ Each sensor device is registered at The Things Network and then the messages sen
 
 <img src="https://github.com/tinyaiot-ps/sensor/blob/main/wiki/TTN Device Registering.jpg" width="100%"/>
 
-<br><br>
+<br>
 
 In The Things Network configuration, custom JSON (Java Script Object Notation) payload formatter is defined in order to decode the messages received at TTN sent by sensor device. The following code example illustrates how JSON payload formatter has been defined for "TinyAIoT" project scenario in order to decode the messages appropriately:
-<br>
+<br><br>
 
 ```javascript
 function decodeUplink(input) {
