@@ -5,10 +5,10 @@ This page provides information about the hardware of our smart noise detection p
 - [Wiring](#wiring)
 
 ## Components
-The Seeed Studio XIAO ESP32S3 Sense is a very small yet powerful microcontroller board. A USB-C cable can be used to flash new programs onto this board, for example with the [Arduino IDE](https://docs.arduino.cc/software/ide/), Thonny, or VSCode using extensions. The Sense version of the XIAO comes with a microphone and camera attachment that has a micro SD card slot. This micro SD can prove very useful when collecting samples for machine learning model training using the real setup that should be later running the inference.
+The Seeed Studio XIAO ESP32S3 Sense is a small yet powerful microcontroller board. A USB-C cable can be used to flash new programs onto this board, for example, with the [Arduino IDE](https://docs.arduino.cc/software/ide/), Thonny, or VSCode using extensions. The Sense version of the XIAO comes with a microphone and camera attachment that has a micro SD card slot. This micro SD can prove very useful when collecting samples for machine learning model training using the real setup that should later run the inference.
 
-The ICS-43434 I2S Digital Microphone is advertised as having low background noise and good frequency characteristics. It outputs I2S audio as a stream of 24-bit serial words and uses only ca. ~500 uA power in normal mode and 230 uA in low power mode.
-Our exemplar was from the DNMS Luftdaten environmental monitoring project and sealed with resin in a thin tube. For outdoor use a foam cap to shield the microphone from wind and etc. is recommendable.
+The ICS-43434 I2S Digital Microphone has low background noise and good frequency characteristics. It outputs I2S audio as a stream of 24-bit serial words and uses only ca. ~500 uA power in normal mode and 230 uA in low power mode.
+Our exemplar was from the DNMS Luftdaten environmental monitoring project and sealed with resin in a thin tube. For outdoor use, a foam cap to shield the microphone from wind and other elements is recommendable.
 
 ## Wiring
 The electrical diagram on the left uses labeled lines to represent connections between components. The image on the right shows how the device looks in the real world, including the colors used to identify each wire's role.
