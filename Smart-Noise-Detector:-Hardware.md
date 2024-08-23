@@ -14,7 +14,7 @@ Our exemplar was from the DNMS Luftdaten environmental monitoring project and se
 [TODO]
 The electrical diagram on the left uses labeled lines to represent connections between components. The image on the right shows how the wiring shown in the diagram looks in the real world, including the colors used to identify each wire's role.
 
-<img src="https://github.com/tinyaiot-ps/sensor/blob/main/wiki/noise_detection_schematic.svg" width="49%"/> <img src="https://github.com/tinyaiot-ps/sensor/blob/main/wiki/noise_detection.png" width="46%"/>
+<img src="https://github.com/tinyaiot-ps/sensor/blob/main/wiki/noise_detection_schematic.svg" width="60%"/> <img src="https://github.com/tinyaiot-ps/sensor/blob/main/wiki/noise_detection.png" width="39%"/>
 
 This table describes how the digital microphone was wired to the Seeed Studio XIAO ESP32S3 microcontroller. (The colors were chosen according to the cables available.)
 
