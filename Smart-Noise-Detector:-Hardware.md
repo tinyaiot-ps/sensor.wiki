@@ -7,7 +7,7 @@ This page provides information about the hardware used in our smart noise detect
 ## Components
 The Seeed Studio XIAO ESP32S3 Sense is a small yet powerful microcontroller board. A USB-C cable can be used to flash new programs onto this board, for example, with the [Arduino IDE](https://docs.arduino.cc/software/ide/), Thonny, or VSCode using extensions. The microcontroller has a Wifi antenna that is used for network connection and data transfer in this project. 
 
-The Sense version of the XIAO comes with a microphone and camera attachment with a micro SD card slot. This micro SD can prove very useful when collecting machine learning model training samples using the actual setup that should run the inference later.
+The Sense version of the XIAO comes with a microphone and camera attachment with a micro SD card slot. This micro SD isn't used for the noise detection program but can prove very useful when collecting machine learning model training samples using the actual setup that should run the inference later.
 
 The ICS-43434 I2S Digital Microphone has low background noise and good frequency characteristics. It outputs I2S audio as a stream of 24-bit serial words and uses only ca. ~500 uA power in normal mode and 230 uA in low-power mode.
 Our exemplar was from the DNMS Luftdaten environmental monitoring project and sealed with resin in a thin tube. For outdoor use, a foam cap to shield the microphone from wind and other elements is recommended.
