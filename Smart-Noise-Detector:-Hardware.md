@@ -11,8 +11,7 @@ The ICS-43434 I2S Digital Microphone is advertised as having low background nois
 Our exemplar was from the DNMS Luftdaten environmental monitoring project and sealed with resin in a thin tube. For outdoor use a foam cap to shield the microphone from wind and etc. is recommendable.
 
 ## Wiring
-[TODO]
-The electrical diagram on the left uses labeled lines to represent connections between components. The image on the right shows how the wiring shown in the diagram looks in the real world, including the colors used to identify each wire's role.
+The electrical diagram on the left uses labeled lines to represent connections between components. The image on the right shows how the device looks in the real world, including the colors used to identify each wire's role.
 
 <img src="https://github.com/tinyaiot-ps/sensor/blob/main/wiki/noise_detection_schematic.svg" width="60%"/> <img src="https://github.com/tinyaiot-ps/sensor/blob/main/wiki/noise_detection.png" width="39%"/>
 
