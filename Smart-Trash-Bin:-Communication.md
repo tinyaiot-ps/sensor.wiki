@@ -38,6 +38,7 @@ Each sensor device is registered at The Things Network and then the messages sen
 <br><br>
 
 In The Things Network configuration, custom JSON (Java Script Object Notation) payload formatter is defined in order to decode the messages received at TTN sent by sensor device. The following code example illustrates how JSON payload formatter has been defined for "TinyAIoT" project scenario in order to decode the messages appropriately:
+<br>
 
 ```javascript
 function decodeUplink(input) {
@@ -52,6 +53,7 @@ function decodeUplink(input) {
   };
 }
 ```
+<br>
 
 In order to connect to MQTT an API key needs to be generated at The Things Network which functions as connection password. This is shown under "Integrations -> MQTT" menu on TTN as can be seen in the following image which was used for setting up the integrations for "TinyAIoT" project: 
 
