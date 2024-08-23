@@ -62,8 +62,11 @@ In order to connect to MQTT an API key needs to be generated at The Things Netwo
 
 
 Once the sensor devices are registered successfully at TTN, then any live data sent by these sensor devices can also be seen on TTN under “Live Data” menu as illustrated in the following image which was used for our "TinyAIoT" project scenario:
+<br><br>
 
 <img src="https://github.com/tinyaiot-ps/sensor/blob/main/wiki/TTN Live Data.jpg" width="100%"/>
+
+<br><br>
 
 
 
