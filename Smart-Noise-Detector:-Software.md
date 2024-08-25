@@ -50,7 +50,7 @@ In the "Board Manager" tab search for "esp32" by Espressif Systems and change th
 Download the folder `General_EI_dB_Wlan` and the [`ei-duonoise-arduino-1.0.2.zip`](https://github.com/tinyaiot-ps/sensor/blob/main/ei-duonoise-arduino-1.0.2.zip). Place the `General_EI_dB_Wlan`, where you keep your other Arduino sketches.
 To import the custom Machine Learning Library, go to "Sketch", then under "Include Library" select "Add .ZIP Library" and choose the downloaded `ei-duonoise-arduino-1.0.2.zip`.
 
-When you connect the microcontroller to the computer make sure to enable PSRAM in the "Tools".
+After you connect the microcontroller to the computer make sure to enable PSRAM in the "Tools".
 Then you can upload the code to the microcontroller via the right-pointing arrow at the top. 
 If you run into a "Ping timeout" message that crashes the IDE, you can try switching to the older IDE version, which seems to work around the problem for some.
 
