@@ -46,8 +46,10 @@ The device-specific configurations must be made in the file `config.h`.
 This chapter explains how to compile and upload the onto the XIAO ESP32S3 microcontroller. 
 First, you need to have [Arduino IDE](https://docs.arduino.cc/software/ide/), and the [ESP32 Board Manager](https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json) set in the Preferences. 
 In the "Board Manager" tab search for "esp32" by Espressif Systems and change the installed version to 2.0.17. This needs to be done because the newer versions don't have the `<driver/i2s.h>` necessary for the external I2S microphone.
+
 Download the folder `General_EI_dB_Wlan` and the [`ei-duonoise-arduino-1.0.2.zip`](https://github.com/tinyaiot-ps/sensor/blob/main/ei-duonoise-arduino-1.0.2.zip). Place the `General_EI_dB_Wlan`, where you keep your other Arduino sketches.
 To import the custom Machine Learning Library, go to "Sketch", then under "Include Library" select "Add .ZIP Library" and choose the downloaded `ei-duonoise-arduino-1.0.2.zip`.
+
 When you connect the microcontroller to the computer make sure to enable PSRAM in the "Tools".
 Then you can upload the code to the microcontroller via the right-pointing arrow at the top. 
 If you run into a "Ping timeout" message that crashes the IDE, you can try switching to the older IDE version, which seems to work around the problem for some.
