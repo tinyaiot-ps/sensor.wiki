@@ -58,7 +58,7 @@ If you run into a "Ping timeout" message that crashes the IDE, you can try switc
 ## Inference Cycle
 The software continuously classifies ambient noise using a pre-trained machine learning model and sends the results to a backend server over Wi-Fi. The system operates in a loop that handles data acquisition, inference, and network communication.
 
-The process is divided into phases, which are executed sequentially. The main phases in the code are initialization, data collection, inference, and result transmission. The process repeats once all phases are complete, and no power-saving modes or deep sleep are implemented.
+The process is divided into phases, which are executed sequentially. The main phases in the code are initialization, following with continuous data collection, inference, and result transmission. The process repeats endlessly, and no power-saving modes or deep sleep are implemented.
 
 ```mermaid
 flowchart LR
