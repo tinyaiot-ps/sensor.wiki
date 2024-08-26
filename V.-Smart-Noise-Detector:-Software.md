@@ -62,16 +62,19 @@ The process is divided into phases, which are executed sequentially. The main ph
 
 ```mermaid
 flowchart LR
-start([Start]) --> init_wifi[Initialize and Connect to Wi-Fi]
-init_wifi --> init_inference[Setup Inference and I2S Interface]
-init_inference --> collect_data[Capture Audio Data]
-collect_data --> check_data{Is Data Ready?}
-check_data -- "Not Ready" --> collect_data
-check_data -- "Ready" --> run_inference[Run Audio Inference]
-run_inference --> calculate_dbfs[Calculate dBFS Sound Level]
-calculate_dbfs --> transmit_results[Transmit Results Over Wi-Fi]
-transmit_results --> loop[Repeat Process]
-loop --> collect_data
+start([Start]) --> connect_wifi[Connect to Wi-Fi]
+connect_wifi --> check_wifi{Wi-Fi Connected?}
+check_wifi -- "No" --> retry_wifi[Retry Wi-Fi Connection] --> check_wifi
+check_wifi -- "Yes" --> init_microphone[Initialize Microphone]
+init_microphone --> check_microphone{Microphone Initialized?}
+check_microphone -- "No" --> error_init[Debug: Error, Microphone Initialization Failed]
+check_microphone -- "Yes" --> debug_print[Debug: Print Inference Settings]
+debug_print --> main_loop[Loop]
+main_loop --> run_inference[Run Inference]
+run_inference --> check_inference{Inference Successful?}
+check_inference -- "No" --> error_inference[Debug: Error, Inference Failed] --> main_loop
+check_inference -- "Yes" --> send_results[Send dBFS and Prediction over Wi-Fi]
+send_results --> main_loop
 ```
 
 ## Tiny Machine Learning
