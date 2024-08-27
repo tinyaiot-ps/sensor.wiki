@@ -1,5 +1,7 @@
 This page provides information about our smart noise detector software.
 
+The device captures a recording using the connected microphone to classify the audio as noise or not-noise, and to calculate the loudness as dB compared to full scale. The results are transmitted over WiFi to a specified server for tracking and further analysis.
+
 ## Contents
 - [Tools & Libraries](#tools--libraries)
 - [Settings](#settings)
