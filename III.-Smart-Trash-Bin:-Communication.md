@@ -36,6 +36,7 @@ The following images illustrate how these steps were carried out for "TinyAIoT" 
 
 <img src="https://github.com/tinyaiot-ps/sensor/blob/main/wiki/Console.jpg" width="100%"/>
 <br><br>
+<br><br>
 
 <img src="https://github.com/tinyaiot-ps/sensor/blob/main/wiki/Region.jpg" width="100%"/>
 <br><br>
