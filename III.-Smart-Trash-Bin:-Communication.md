@@ -43,7 +43,7 @@ The following images illustrate how these steps were carried out for "TinyAIoT" 
 
 <img src="https://github.com/tinyaiot-ps/sensor/blob/main/wiki/Application.jpg" width="100%"/>
 
-<br>
+<br><br>
 
 Once application is created then end device registration can be carried out. Device registering can be carried out under “End Devices” menu as can be seen in the following image which was used for registering "TinyAIoT" sensor devices:
 
