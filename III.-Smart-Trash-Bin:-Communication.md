@@ -30,7 +30,7 @@ The sensor measurements received by The Things Network are sent to the backend d
 Hence, our backend database acts as MQTT Topic Subscriber and subscribes to relevant MQTT Topic in order to receive sensor recorded measurements from TTN where these messages are stored. Our smart trash bin acts as MQTT Publisher in "TinyAIoT" project scenario. 
 
 ## The Things Network Configuration
-Each sensor device is registered at The Things Network and then the messages sent by sensor devices are received and processed at TTN. For using TTN services, one needs to create an account on the website and then using login credentials one can navigate to the console page where all details need to be specified for device registering. Refer to [TTN documentation](https://www.thethingsindustries.com/docs/)regarding TTN services usage.
+Each sensor device is registered at The Things Network and then the messages sent by sensor devices are received and processed at TTN. For using TTN services, one needs to create an account on the website and then using login credentials one can navigate to the console page where all details need to be specified for device registering. Refer to [TTN documentation](https://www.thethingsindustries.com/docs/) regarding TTN services usage.
  
 Device registering can be carried out under “End Devices” menu as can be seen in the following image which was used for registering "TinyAIoT" sensor devices:
 
