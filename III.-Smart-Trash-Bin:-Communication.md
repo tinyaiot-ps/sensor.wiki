@@ -31,6 +31,8 @@ Hence, our backend database acts as MQTT Topic Subscriber and subscribes to rele
 
 ## The Things Network Configuration
 Each sensor device is registered at The Things Network and then the messages sent by sensor devices are received and processed at TTN. For using TTN services, one needs to create an account on the website and then using login credentials one can navigate to the console page where all details need to be specified for device registering. Refer to [TTN documentation](https://www.thethingsindustries.com/docs/) regarding TTN services usage.
+
+<img src="https://github.com/tinyaiot-ps/sensor/blob/main/wiki/Console.jpg" width="50%"/>
  
 Device registering can be carried out under “End Devices” menu as can be seen in the following image which was used for registering "TinyAIoT" sensor devices:
 
