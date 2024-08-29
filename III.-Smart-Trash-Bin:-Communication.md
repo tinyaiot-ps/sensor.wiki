@@ -30,18 +30,20 @@ The sensor measurements received by The Things Network are sent to the backend d
 Hence, our backend database acts as MQTT Topic Subscriber and subscribes to relevant MQTT Topic in order to receive sensor recorded measurements from TTN where these messages are stored. Our smart trash bin acts as MQTT Publisher in "TinyAIoT" project scenario. 
 
 ## The Things Network Configuration
-Each sensor device is registered at The Things Network and then the messages sent by sensor devices are received and processed at TTN. For using TTN services, one needs to create an account on the website and then using login credentials one can navigate to the console menu on left side and thereby choosing relevant region and then proceeding with application creation where all details need to be specified for device registering. The following images illustrate how these steps were carried out for "TinyAIoT" project:
+Each sensor device is registered at The Things Network and then the messages sent by sensor devices are received and processed at TTN. For using TTN services, one needs to create an account on the website and then using login credentials one can navigate to the console menu on left side and thereby choosing relevant region and then proceeding with application creation. A usage [documentation](https://www.thethingsindustries.com/docs/) is also available for using TTN services which does a good job at explaining the functionalities. 
+
+Once application is created then end device registration can be carried out. The following images illustrate how these steps were carried out for "TinyAIoT" project:
 
 <img src="https://github.com/tinyaiot-ps/sensor/blob/main/wiki/Console.jpg" width="100%"/>
+<br><br>
 
 <img src="https://github.com/tinyaiot-ps/sensor/blob/main/wiki/Region.jpg" width="100%"/>
+<br><br>
 
 <img src="https://github.com/tinyaiot-ps/sensor/blob/main/wiki/Application.jpg" width="100%"/>
 
 <br><br>
 
-A usage [documentation](https://www.thethingsindustries.com/docs/) is also available for using TTN services which does a good job at explaining the functionalities.
- 
 Device registering can be carried out under “End Devices” menu as can be seen in the following image which was used for registering "TinyAIoT" sensor devices:
 
 <br>
