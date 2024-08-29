@@ -89,9 +89,7 @@ Edge Impule follows a two-step approach of working with the samples. First, feat
 Due to the limited resources available, we stick to a very small neural network described in the following and depicted below. The building blocks are a reshape layer to obtain 32 columns, which represent the filters used for feature extraction. The next layer is a 1d convolution with 36 feature maps a kernel size of 3 and two output layers followed by a replica with 72 feature maps and finally a third convolution with 36 feature maps, a 1x1 kernel and 3 output layers which has a dropout rate of 25% during training. The feature maps are flattened and fed into two dense layers with 32 and 8 neurons, respectively.
 We tried different structures and this one achieved the highest accuracy on the validation set of 78%. It is far from perfect but an improvement to randomly guessing which would obtain an accuracy of 50%. For running inference on a five second recording, this architecture (running on the ESP32S3) needs 7 milliseconds.
 
-<div align="center">
-    <img src="https://github.com/user-attachments/assets/2a29afbf-e7d3-4468-97d4-4c7111e7c90c" alt="grafik" width="400"/>
-</div>
+![DuoNoise-Graph](https://github.com/user-attachments/assets/ba5c1e88-da62-424a-9546-2f946da0b275)
 
 There are different ways to improve the noise detection model. First, with a dedicated dataset which contains necessary and expected samples recorded by the microphone that will be used, the incoming data is probably very similar to the training data, which improves the performance of the model.
 Generally, larger models are better as it can be seen in state-of-the-art classification problems. We did not aim to use as much resources as possible, so slightly larger models can lead to further improvements when detecting noise.
