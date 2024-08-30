@@ -39,7 +39,7 @@ Each sensor device is registered at [The Things Network](https://www.thethingsne
 <img src="https://github.com/tinyaiot-ps/sensor/blob/main/wiki/Console.jpg" width="100%"/>
 <br><br>
 
-And thereby choosing relevant region and then proceeding with application creation. A usage [documentation](https://www.thethingsindustries.com/docs/) is also available for using TTN services which does a good job at explaining the functionalities. 
+And thereby choosing relevant region and then proceeding with adding an application. A usage [documentation](https://www.thethingsindustries.com/docs/) is also available for using TTN services which does a good job at explaining the functionalities. 
 The following images illustrate how these steps were carried out for "TinyAIoT" project:
 
 <img src="https://github.com/tinyaiot-ps/sensor/blob/main/wiki/Region.jpg" width="100%"/>
@@ -50,7 +50,7 @@ The following images illustrate how these steps were carried out for "TinyAIoT" 
 
 <br><br>
 
-Once application is created then end device registration can be carried out. Device registering can be carried out under “End Devices” menu as can be seen in the following image which was used for registering "TinyAIoT" sensor devices:
+Once new application is added then end device registration can be carried out. Device registering can be carried out under “End Devices” menu as can be seen in the following image which was used for registering "TinyAIoT" sensor devices:
 
 <br>
 
