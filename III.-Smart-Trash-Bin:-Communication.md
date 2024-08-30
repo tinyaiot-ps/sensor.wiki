@@ -50,7 +50,7 @@ The following images illustrate how these steps were carried out for "TinyAIoT" 
 
 <br><br>
 
-Once new application is added then end device registration can be carried out. Device registering can be carried out under “End Devices” menu as can be seen in the following image which was used for registering "TinyAIoT" sensor devices:
+Once an application has been added then end device registration can be carried out. Device registering can be carried out under “End Devices” menu as can be seen in the following image which was used for registering "TinyAIoT" sensor devices:
 
 <br>
 
