@@ -58,7 +58,7 @@ Once an application has been added then "End Device" registration can be carried
 
 <br>
 
-In The Things Network configuration, custom JavaScript payload formatter is defined in order to decode the messages received at TTN sent by sensor device. The following code example illustrates how JavaScript payload formatter has been defined for "TinyAIoT" project scenario in order to decode the messages appropriately. The source code is available in the repository folder of GitHub which can be accessed here [`Formatter.js`](https://github.com/tinyaiot-ps/sensor/blob/main/Payload%20Formatter/Formatter.js)
+In The Things Network configuration, custom JavaScript payload formatter is defined in order to decode the messages received at TTN sent by sensor devices. The following code example illustrates how JavaScript payload formatter has been defined for "TinyAIoT" project scenario in order to decode the messages appropriately. The source code is available in the repository folder of GitHub which can be accessed here [`Formatter.js`](https://github.com/tinyaiot-ps/sensor/blob/main/Payload%20Formatter/Formatter.js)
 <br><br>
 
 ```javascript
