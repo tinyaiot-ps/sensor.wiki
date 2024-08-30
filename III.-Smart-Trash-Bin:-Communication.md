@@ -16,7 +16,7 @@ The trash bin is fitted with a Time of Flight (ToF) sensor which is the distance
 
 LoRaWAN network consists of a star topology which includes three different types of devices: end devices, gateways and network server. The end devices are the various applications that send the collected data to the gateways using LoRa technology and the gateways forward the data packets received from the end devices to a network server. 
 Our smart trash bin that has the Time of Flight sensor deployed in it acts as the End Node or the End Device in the LoRaWAN network. Then, comes the LoRa gateway which is mounted on a rooftop. This LoRa gateway receives messages sent from sensor devices installed in our smart trash bins and in turn forwards these messages containing sensor measurements to the Network Server in LoRaWAN network which is 
-[The Things Network](https://www.thethingsnetwork.org/) (TTN) in our case. This overall workflow is illustrated in the following image. 
+[The Things Network](https://www.thethingsnetwork.org/) (TTN) in our case. This overall workflow is illustrated in the following image: 
 <br><br>
 
 <img src="https://github.com/tinyaiot-ps/sensor/blob/main/wiki/Workflow.jpg" width="100%"/>
