@@ -29,6 +29,8 @@ The sensor measurements received by The Things Network are sent to the backend d
 
 Hence, our backend database acts as MQTT Topic Subscriber and subscribes to relevant MQTT Topic in order to receive sensor recorded measurements from TTN where these messages are stored. Our smart trash bin acts as MQTT Publisher in "TinyAIoT" project scenario. 
 
+The following image illustrates an example of a typical MQTT message received in our project scenario. Message file is available in the repository.
+
 <img src="https://github.com/tinyaiot-ps/sensor/blob/main/wiki/MQTT-.jpg" width="4000px" height="200px"/>
 
 ## The Things Network Configuration
