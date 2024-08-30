@@ -28,6 +28,7 @@ The software's source code is split up into multiple files based on their purpos
 | [`lora_transceiver.h`](https://github.com/tinyaiot-ps/sensor/blob/main/trash_bin/lora_transceiver.h) [`lora_transceiver.cpp`](https://github.com/tinyaiot-ps/sensor/blob/main/trash_bin/lora_transceiver.cpp) | A wrapper for the functionality provided by the MCCI LoRaWAN LMIC library. |
 | [`status.h`](https://github.com/tinyaiot-ps/sensor/blob/main/trash_bin/status.h) | An enumeration that represents the status of all components. |
 | [`debug.h`](https://github.com/tinyaiot-ps/sensor/blob/main/trash_bin/debug.h) | A macro that removes marked code if debug mode is disabled. |
+| [`LICENSE.txt`](https://github.com/tinyaiot-ps/sensor/blob/main/trash_bin/LICENSE.txt) | The license that applies to the code in this directory. |
 
 ## Settings
 The source code refers to a dedicated header file called `settings.h` in order to alter its behavior. Due to the sensitive nature of some settings, only the template file `settings_template.h` was uploaded to the repository. It must be edited and renamed for the software to work properly.
