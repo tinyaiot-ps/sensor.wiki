@@ -34,12 +34,13 @@ The image below illustrates an example of a typical MQTT message with a JSON pay
 <img src="https://github.com/tinyaiot-ps/sensor/blob/main/wiki/MQTT-.jpg" width="4000px" height="200px"/>
 
 ## The Things Network Configuration
-Each sensor device is registered at The Things Network and then the messages sent by sensor devices are received and processed at TTN. For using TTN services, one needs to create an account on the website and then using login credentials one can navigate to the console menu on left side and thereby choosing relevant region and then proceeding with application creation. A usage [documentation](https://www.thethingsindustries.com/docs/) is also available for using TTN services which does a good job at explaining the functionalities. 
-
-The following images illustrate how these steps were carried out for "TinyAIoT" project:
+Each sensor device is registered at The Things Network and then the messages sent by sensor devices are received and processed at TTN. For using TTN services, one needs to create an account on the website and then using login credentials one can navigate to the console menu on left side : 
 
 <img src="https://github.com/tinyaiot-ps/sensor/blob/main/wiki/Console.jpg" width="100%"/>
 <br><br>
+
+and thereby choosing relevant region and then proceeding with application creation. A usage [documentation](https://www.thethingsindustries.com/docs/) is also available for using TTN services which does a good job at explaining the functionalities. 
+The following images illustrate how these steps were carried out for "TinyAIoT" project:
 
 <img src="https://github.com/tinyaiot-ps/sensor/blob/main/wiki/Region.jpg" width="100%"/>
 <br><br>
