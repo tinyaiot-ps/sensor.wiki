@@ -10,3 +10,15 @@ I. Smart Trash Bin
 II. Smart Noise Detector
   1. [[Hardware|IV. Smart Noise Detector: Hardware]]
   2. [[Software|V. Smart Noise Detector: Software]]
+
+## Contributions
+The following table lists the main contributions of each team member. Additionally, all team members have supported their peers when help was needed, e.g. during programming sessions in the seminar room.
+
+| Name | Contributions |
+|-|-|
+| _Anni_ | microphone experiments and software, hardware assembly
+| _Michael_ | hardware assembly, noise classification model
+| _Philipp_ | LoRa experiments, trash bin software, hardware procurement and assembly, box design and fabrication
+| _Shadia_ | hardware assembly, LoRa communication design, MQTT communication implementation, TTN configuration
+
+We would also like to thank our supervisors for their kind advice on hardware selection and for the soldering workshop.
